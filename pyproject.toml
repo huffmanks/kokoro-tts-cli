@@ -1,0 +1,11 @@
+[project]
+name = "kokoro-tts-cli"
+version = "0.1.0"
+description = "Simple CLI for generating speech locally with Kokoro ONNX. Supports single, multiple and blended voices with optional MP3 output."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "kokoro-onnx>=0.5.0",
+    "numpy>=2.4.4",
+    "soundfile>=0.13.1",
+]
